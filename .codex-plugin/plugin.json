@@ -1,0 +1,18 @@
+{
+  "name": "codex-multi-access",
+  "version": "0.5.1",
+  "description": "Set up and verify one local Codex daemon shared by first-party CLI, Desktop and Mobile Remote clients.",
+  "author": {
+    "name": "Codex Multi Access contributors"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Multi Access",
+    "shortDescription": "Guided, local-only first-party session sharing.",
+    "longDescription": "A macOS skill and helper for a shared Codex runtime. Dock sharing is maintained automatically after setup. Experimental and not affiliated with OpenAI.",
+    "developerName": "Codex Multi Access contributors",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Use $multi-access to check this host and set up the shared Desktop connection."
+  }
+}

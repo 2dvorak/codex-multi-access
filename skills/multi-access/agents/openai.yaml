@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Multi Access"
+  short_description: "Set up and verify shared first-party Codex sessions"
+  default_prompt: "Use $multi-access to check this Mac and set up the shared Desktop connection."

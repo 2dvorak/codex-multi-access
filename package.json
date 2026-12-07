@@ -1,0 +1,12 @@
+{
+  "name": "codex-multi-access",
+  "version": "0.5.1",
+  "private": true,
+  "description": "Local-only shared Codex daemon helper and guided first-party client setup",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "os": ["darwin"],
+  "scripts": { "test": "node --test test/*.test.mjs", "doctor": "node scripts/multi-access.mjs doctor", "package": "node scripts/package.mjs" },
+  "dependencies": { "ws": "8.22.0" }
+}
