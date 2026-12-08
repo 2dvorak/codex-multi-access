@@ -44,6 +44,12 @@ The login job restores the GUI socket setting at sign-in and checks it every 30 
 
 Run `status` to inspect the job. To turn off sharing, run `node scripts/multi-access.mjs dock-disable` and reopen ChatGPT. This removes the login job and the GUI setting it owns. A separately configured URL takes precedence. After a Desktop build change, review compatibility and rerun setup for the new build.
 
+## Chrome computer use
+
+With this route alone, the official Chrome tool does not work in ChatGPT Desktop or the CLI. Desktop gives the browser only to sessions that run under the Desktop app, and here every session runs on the Codex daemon.
+
+[codex-cli-computer-use](https://github.com/2dvorak/codex-cli-computer-use) can be installed alongside. While it is on, Desktop ignores the GUI socket setting above and connects through that project instead. In its persist mode, Desktop and the CLI keep sharing the daemon's sessions and the Chrome tool works in both. Mobile Remote has not been tested with it.
+
 ## Shared-session launcher
 
 For explicit CLI routing and a Mobile Remote readiness check, use the launcher:
